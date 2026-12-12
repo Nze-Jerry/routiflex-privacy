@@ -5,57 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Routiflex Privacy Policy | Vantage Data Media</title>
 <meta name="description" content="How Routiflex for Android handles routines, reminders, activity data, purchases and backups, and how to delete your information.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123F43'/%3E%3Cpath d='M35.396,19.327 A13.120,13.120 0 1 0 44.673,35.396' fill='none' stroke='%23FFD27A' stroke-width='5.44' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3.52' fill='%23FFD27A'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f8faf7;color:#203835;font:1.05rem/1.65 system-ui,sans-serif}
-header{background:#093e3b;color:#fff;border-bottom:4px solid #edc36f}
-main,header div,footer{width:min(100% - 40px,740px);margin:auto}
-header div{padding:36px 0}
-strong{color:#104e47}
-header b{display:flex;align-items:center;gap:10px;font-size:1.2rem}
-header b:before{content:"";width:16px;height:16px;border:5px solid #edc36f;border-right-color:transparent;border-radius:50%;transform:rotate(-30deg)}
+:root{--bg:#f8faf7;--text:#203835;--strong:#104e47;--link:#00635a;--rule:#c7dcd6}
+@media (prefers-color-scheme:dark){:root{--bg:#102427;--text:#dbe9e5;--strong:#9fded2;--link:#8fd3c8;--rule:#2c4c4f}}
+body{margin:0;background:var(--bg);color:var(--text);font:1.05rem/1.65 system-ui,sans-serif}
+header{background:#123f43;color:#fff;border-bottom:4px solid #ffd27a}
+main,header div.wrap,footer{width:min(100% - 40px,740px);margin:auto}
+header div.wrap{padding:36px 0}
+strong{color:var(--strong)}
+.brand{display:flex;align-items:center;gap:12px;font-size:1.2rem;font-weight:700}
+.brand svg{flex:none;width:44px;height:44px}
 h1,h2{line-height:1.18;letter-spacing:-.03em}
 h1{font-size:clamp(2.25rem,7vw,3.5rem);margin:24px 0 12px}
 header p{margin:0;color:#cae5df;font-size:.95rem}
 main{padding:12px 0 36px}
-h2{font-size:1.45rem;margin:2rem 0 .6rem;color:#104e47}
+h2{font-size:1.45rem;margin:2rem 0 .6rem;color:var(--strong)}
 p{margin:.75rem 0}
-a{color:#00635a;text-underline-offset:3px;overflow-wrap:anywhere}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.96rem;padding:12px 0 20px;border-bottom:1px solid #c7dcd6}
-footer{padding:20px 0 40px;border-top:1px solid #c7dcd6;font-size:.92rem}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.96rem;padding:12px 0 20px;border-bottom:1px solid var(--rule)}
+footer{padding:20px 0 40px;border-top:1px solid var(--rule);font-size:.92rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </style>
 </head>
 <body>
-<header id="top"><div><b>Routiflex</b><h1>Privacy Policy</h1><p>Vantage Data Media · Android · Effective 12 December 2026</p></div></header>
+<header id="top"><div class="wrap">
+<div class="brand"><svg viewBox="0 0 64 64" role="img" aria-label="Routiflex logo"><rect width="64" height="64" rx="14" fill="#0b3033"/><path d="M35.396,19.327 A13.120,13.120 0 1 0 44.673,35.396" fill="none" stroke="#ffd27a" stroke-width="5.44" stroke-linecap="round"/><circle cx="32" cy="32" r="3.52" fill="#ffd27a"/></svg><span>Routiflex</span></div>
+<h1>Privacy Policy</h1><p>Vantage Data Media · Android · Effective 12 December 2026</p></div></header>
 <main>
 <p>Routiflex helps you plan your day, follow routines and adjust when your schedule changes. You can use it offline without creating a Routiflex account. Your personal planner records stay on your device unless you choose to copy or share them. Vantage Data Media does not receive or sell your planner records. Routiflex has no ads or cloud server.</p>
-<nav aria-label="Policy sections"><a href="#data">On your phone</a><a href="#sharing">Transfers and services</a><a href="#delete">Delete data</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Policy sections"><a href="#data">On your phone</a><a href="#alerts">Alarms and controls</a><a href="#sharing">Transfers and services</a><a href="#delete">Delete data</a><a href="#children">Children</a><a href="#contact">Contact</a></nav>
 <h2 id="data">What Routiflex uses on your phone</h2>
 <p><strong>Plans and habits.</strong> Routiflex stores your routines, tasks, work shifts, schedules, habits, timers, completion history, saved card words, game progress and settings. It uses these records to run your plans, suggest changes and show your progress.</p>
 <p><strong>Reminders and wellbeing.</strong> If you use these features, Routiflex stores alarm times and labels, water logs, medication names and schedules, times you mark medication as taken, mood and energy check-ins, and diary entries. It uses these details for reminders, personal history and insights on your phone. Vantage Data Media does not receive these records through the app.</p>
-<p><strong>Steps and workouts.</strong> When you choose to count steps, Routiflex uses the Physical activity permission to read your phone’s step counter. During a walk or run you start, it can use location to calculate distance, including while the screen is off. Routiflex does not request background location permission or save or export your precise route. You can enter distance manually. The app stores workout details such as time and distance locally. You can stop the workout to end location use.</p>
-<p><strong>Calendar.</strong> With permission, Routiflex checks busy times in calendars you select to help plan around other commitments. It reads start and end times and skips titles, locations and guest lists. If you choose to add a routine to a calendar, you review it in the calendar app. Your calendar provider may sync saved events according to your settings.</p>
+<p><strong>Steps and workouts.</strong> When you choose to count steps, Routiflex uses the Physical activity permission to read your phone’s step counter. During a walk or run you start, it can use location to calculate distance, including while the screen is off. Routiflex does not request background location permission. Location readings are kept in a temporary file on your phone during the walk or run and deleted when it ends. Only the time, steps and distance are saved. Your route is never saved, exported or sent anywhere. You can enter distance manually instead, and you can stop the workout at any time to end location use.</p>
+<p><strong>Calendar.</strong> With permission, Routiflex checks busy times in calendars you select to help plan around other commitments. To let you choose, it lists each calendar’s name and account. For events, it reads only start and end times and whether they show you as busy. It skips titles, locations, descriptions and guest lists. If you choose to add a routine to a calendar, your calendar app opens so you can review it before saving. Your calendar provider may sync saved events according to your settings.</p>
+<p><strong>Spoken cues.</strong> If you turn on spoken step names, Routiflex passes that text to the text-to-speech service chosen in your phone’s settings, which reads it aloud.</p>
 <p>These features are personal planning tools. Routiflex does not provide medical advice or recommend medication doses.</p>
-<h2>Alarms, notifications and privacy controls</h2>
+<h2 id="alerts">Alarms, notifications and privacy controls</h2>
 <p>Routiflex uses Android notifications, exact alarms and full-screen alerts to deliver reminders, show running timers and ring over the lock screen. To restore alarms after a restart, Android can access scheduling details, including alarm labels and linked routine titles, before the first unlock.</p>
 <p>Notifications, home-screen widgets and spoken cues can reveal information to people nearby. Medication reminders hide the medication name on the lock screen by default. You can change notification visibility and revoke permissions in Android settings. Features that depend on those permissions may stop working or arrive late.</p>
 <p>Optional PIN and biometric locks restrict access to the app or diary. Diary notes are encrypted when a lock is enabled. Routiflex does not store your PIN itself. Android handles biometric verification and gives Routiflex the result. Routiflex does not receive your fingerprint or face data.</p>
 <h2 id="sharing">When information leaves your phone</h2>
-<p><strong>Backups and exports.</strong> You choose where to save password-encrypted backups. Readable exports can include routines, history and workouts. They exclude diary entries. Anyone with access to a readable file can see its contents. If you save a file with a cloud provider, that provider handles the copy.</p>
+<p><strong>Backups and exports.</strong> Android’s automatic cloud backup is turned off for Routiflex, so Android does not copy your records to a cloud backup. You choose where to save password-encrypted backups. Readable exports can include routines, history and workouts. They exclude diary entries. Anyone with access to a readable file can see its contents. If you save a file with a cloud provider, that provider handles the copy.</p>
 <p><strong>Phone transfers.</strong> You can pair two phones and transfer selected records over an encrypted local Wi-Fi connection. Diary transfer is optional. You can enter the pairing code by hand or scan a QR code.</p>
-<p><strong>QR scanning.</strong> Google Play services processes the camera image on your device and returns the scan result to Routiflex. Google’s scanner collects technical information for diagnostics and usage analytics. This can include device and app details, device or installation identifiers, scanner settings, performance, event types and errors. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s scanner data disclosures</a>.</p>
+<p><strong>QR scanning.</strong> Google Play services processes the camera image on your device and returns the scan result to Routiflex. Google’s scanner collects technical information for diagnostics and usage analytics. This can include device and app details, device or installation identifiers, scanner settings, performance, event types and errors. Typing the pairing code instead avoids the scanner. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s scanner data disclosures</a>.</p>
 <p><strong>Purchases.</strong> Routiflex keeps trial and access information locally. Google Play processes subscription and lifetime purchases and provides purchase details to verify or restore access. Vantage Data Media does not receive your full payment card details. Google handles its service data under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+<p><strong>Links.</strong> When you open a link from Routiflex, such as this policy online or your subscription in Google Play, your browser or Google Play opens it and handles that visit under its own policy.</p>
 <p><strong>Support.</strong> If you email us, we receive your email address, message and any attachments you choose to send. We use them to respond and investigate your request. Please leave out private diary entries, health information, passwords and backup files.</p>
 <h2 id="delete">How long data stays and how to delete it</h2>
-<p>Local records stay on your device until removed. Deleting a routine keeps past sessions in History. To clear your personal records, use <strong>Erase my personal data</strong> under <strong>Settings → Backup and export</strong>. This removes routines, history, diary entries, reminders, workouts, saved words and settings from this phone. Clearing Android app storage also removes local app data. Vantage Data Media cannot remotely recover or erase records on your phone.</p>
+<p>Local records stay on your device until removed. Deleting a routine keeps past sessions in History. To clear your personal records, use <strong>Erase my personal data</strong> under <strong>Settings → Backup and export</strong>. This removes routines, history, diary entries, reminders, workouts, saved words and settings from this phone. Your purchase, trial dates and app lock stay, so erasing does not restart the trial or leave the app unlocked. Clearing Android app storage also removes local app data. Vantage Data Media cannot remotely recover or erase records on your phone.</p>
 <p>Delete separate backups, exports, transferred copies and calendar events wherever you saved them. Removing the app does not cancel a subscription. You can manage it in Google Play. Google controls retention of its purchase and service records.</p>
 <p>We keep support correspondence as needed to handle your request and meet applicable legal obligations. You can email us to ask for deletion of correspondence we hold.</p>
-<h2>Children</h2>
+<h2 id="children">Children</h2>
 <p>Routiflex is designed for people aged 13 and older.</p>
 <h2 id="contact">Contact and changes</h2>
 <p>For privacy questions or requests, contact Vantage Data Media at <a href="mailto:vantagedatamedia@gmail.com">vantagedatamedia@gmail.com</a>. We will post changes to this policy here and update the date above.</p>
-<p>GitHub Pages hosts this page. GitHub processes website access information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+<p>GitHub Pages hosts the online copy of this policy. GitHub processes website access information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+<p>A complete copy of this policy is also in the app, under Settings → About → Privacy Policy, and works without an internet connection.</p>
 </main>
-<footer><a href="#top">Back to top</a></footer>
+<footer><span>© 2026 Vantage Data Media</span><a href="#top">Back to top</a></footer>
 </body>
 </html>
